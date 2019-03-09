@@ -1,11 +1,13 @@
 Use this page as a guideline on what you need to do for a FIC release.
 
 In general, there are a few easy steps to follow:
-Part 1:
+
+Part 1 - Handling the issue:
 - Make an issue called "[Weekly Release] MM-DD-YYY"
 - Add the data from the end of this page, under the "**Template to be used in issues:**" section.
 - Verify that the script is running, based on the checklist.
-Part 2:
+
+Part 2 - Handling the release:
 - Create a release on this page: [Create a new Draft Release](https://github.com/mozilla-releng/firefox-infra-changelog/releases/new)
 - Add the data from the end of this page, under the "**Template to be used in release:**" section.
 - Save everything **as Draft**.
